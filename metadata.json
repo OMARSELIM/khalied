@@ -1,0 +1,8 @@
+{
+  "name": "Remix سيف الله: فتوحات خالد بن الوليد",
+  "description": "لعبة قيادة عسكرية استراتيجية وتكتيكية تقود فيها جيش خالد بن الوليد، وتصدر الأوامر للمشاة والرماة والفرسان لخوض المعارك وفتح الأقاليم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
